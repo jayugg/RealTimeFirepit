@@ -1,0 +1,19 @@
+<Project>
+    <!-- Set your vs installation here! -->
+    <PropertyGroup>
+        <VINTAGE_STORY>$(VINTAGE_STORY_1_21)</VINTAGE_STORY>
+        <WorldName>[TEST] RealTimeFirepit</WorldName>
+        <DevModPath>$(HOME)/Library/Application Support/VintagestoryDev/Mods</DevModPath>
+        <DevDataPath>$(HOME)/Library/Application Support/VintagestoryDataDev</DevDataPath>
+    </PropertyGroup>
+
+    <!-- Shorten stacktrace paths -->
+    <PropertyGroup>
+        <Deterministic>true</Deterministic>
+        <DeterministicSourcePaths>true</DeterministicSourcePaths>
+    </PropertyGroup>
+    <!-- Make the project root a source root so paths get normalized -->
+    <ItemGroup>
+        <SourceRoot Include="$(MSBuildThisFileDirectory)"/>
+    </ItemGroup>
+</Project>
