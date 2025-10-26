@@ -1,10 +1,10 @@
 {
   "type": "code",
   "modId": "realtimefirepit",
-  "name": "RealTimeFirepit",
+  "name": "Victy's Real Time Firepit",
   "side": "Universal",
   "authors": [ "jayu" ],
-  "description": "",
+  "description": "Make firepit burn time scale with calendar time",
   "version": "1.0.0",
   "dependencies": { "game": "" }
 }
