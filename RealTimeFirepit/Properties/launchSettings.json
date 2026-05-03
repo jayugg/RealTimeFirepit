@@ -3,13 +3,13 @@
     "Client": {
       "commandName": "Executable",
       "executablePath": "$(VINTAGE_STORY)/Vintagestory",
-      "commandLineArgs": "--tracelog --playStyle \"preset-surviveandbuild\" --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" \"$(TestDataPath)/Mods\" --openWorld \"$(WorldName)\" --dataPath \"$(TestDataPath)\"",
+      "commandLineArgs": "--tracelog --playStyle \"preset-surviveandbuild\" --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" \"$(TestDataPath)/Mods\" --openWorld \"$(WorldName)\" ",
       "workingDirectory": "$(VINTAGE_STORY)"
     },
     "Server": {
       "commandName": "Executable",
       "executablePath": "$(VINTAGE_STORY)/VintagestoryServer",
-      "commandLineArgs": "--tracelog --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" --dataPath \"$(TestDataPath)\"",
+      "commandLineArgs": "--tracelog --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" ",
       "workingDirectory": "$(VINTAGE_STORY)"
     },
     "ClientFlat": {
@@ -26,8 +26,20 @@
     "ServerFlat": {
       "commandName": "Executable",
       "executablePath": "$(VINTAGE_STORY)/VintagestoryServer",
-      "commandLineArgs": "--tracelog --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" -o \"$(WorldName) Flat\" --dataPath \"$(TestDataPath)\"",
+      "commandLineArgs": "--tracelog --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" -o \"$(WorldName) Flat\" ",
       "workingDirectory": "$(VINTAGE_STORY)"
+    },
+    "ClientDotnet": {
+      "commandName": "Executable",
+      "executablePath": "/usr/local/share/dotnet/x64/dotnet",
+      "commandLineArgs": "\"$(VINTAGE_STORY)/Vintagestory.dll\" --tracelog --addModPath \"$(ProjectDir)/bin/$(Configuration)/Mods\" \"$(DevModPath)\" ",
+      "workingDirectory": "$(VINTAGE_STORY)",
+      "environmentVariables": {
+        "DOTNET_gcServer": "1",
+        "DOTNET_GCNoAffinitize": "1",
+        "DOTNET_TieredPGO": "1",
+        "DYLD_LIBRARY_PATH": "$(VINTAGE_STORY)/Lib"
+      }
     }
   }
 }

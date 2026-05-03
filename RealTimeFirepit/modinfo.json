@@ -5,6 +5,6 @@
   "side": "Universal",
   "authors": [ "jayu" ],
   "description": "Make firepit burn time scale with calendar time",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "dependencies": { "game": "" }
 }
